@@ -1,1 +1,1 @@
-Welcome to the C wiki!
+Burada C notlarım bulunacak. (:
