@@ -15,7 +15,7 @@
 
 
 # Konu Başlıkları
-1. [Değişkenler](.)
+1. [Değişkenler](https://github.com/qusilen/C/wiki/Değişkenler#değişkenler)
 2. [Format Belirteçleri](.)
 3. [Operatörler](.)
 
