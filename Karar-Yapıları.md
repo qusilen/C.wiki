@@ -1,2 +1,0 @@
-## Karar Yapıları
-### If-Else:
